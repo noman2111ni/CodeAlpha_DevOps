@@ -1,5 +1,4 @@
-# 🐳 Docker Web Server Task - CodeAlpha DevOps Internship
-
+# 🐳 Docker Web Server 
 ## Overview
 
 A Node.js web application deployed inside Docker containers with Nginx as a reverse proxy.
@@ -30,5 +29,3 @@ docker compose up --build
 ## Student Info
 
 - **Name:** Nouman Shabeer
-- **Student ID:** CA/DF1/136816
-- **Internship:** CodeAlpha DevOps
